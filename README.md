@@ -47,6 +47,8 @@ O APK debug é para testes e não é uma versão assinada para publicação na G
 ## Documentação
 
 - [Plano do projeto e decisões](docs/PLANO_DO_PROJETO.md)
+- [Arquitetura da nuvem e sincronização](docs/NUVEM_E_SINCRONIZACAO.md)
+- [Migração SQL Supabase com políticas de segurança](supabase/migrations/202612120001_guardian_cloud.sql)
 - [Repositório XFLUX Guardian](https://github.com/xfluxsocialclube/XFLUX-Guardian)
 
 ## Identificação
